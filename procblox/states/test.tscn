@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://boll0y6l25anf"]
+
+[ext_resource type="Script" uid="uid://bqnylhmnvutl5" path="res://scripts/test_generator.gd" id="1_kqgq2"]
+
+[node name="Test" type="Node3D" unique_id=540578125]
+script = ExtResource("1_kqgq2")
+voxel_max_x = 4.0
+voxel_max_z = 4.0
